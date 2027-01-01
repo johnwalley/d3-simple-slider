@@ -1,0 +1,5 @@
+# Cloudflare Pages configuration for the Storybook docs site.
+# Build command: npm run build-storybook
+name = "d3-simple-slider"
+compatibility_date = "2027-01-01"
+pages_build_output_dir = "storybook-static"

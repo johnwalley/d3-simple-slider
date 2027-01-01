@@ -1,4 +1,4 @@
-import { event, select } from 'd3-selection';
+import { select } from 'd3-selection';
 import { max, min, range } from 'd3-array';
 import {
   sliderBottom,
@@ -183,7 +183,7 @@ export const Range = () => {
   select(div)
     .append('button')
     .text('Reset')
-    .on('click', () => {
+    .on('click', (event) => {
       slider.value(defaultValue);
       event.preventDefault();
     });
